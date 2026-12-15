@@ -6,7 +6,7 @@ version="2.0" xmlns:iffy="http://tech.interfluidity.com/xml/iffy/" xmlns:atom="h
     <link>https://drafts.interfluidity.com/index.html</link>
     <description><![CDATA[Steve Randy Waldman's thoughts on policy and economics. Always unfinished.]]></description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:05:28 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:19:21 -0500</lastBuildDate>
     <generator>https://github.com/swaldman/unstatic</generator>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <atom:link type="application/rss+xml" rel="self" href="https://drafts.interfluidity.com/feed/index.rss"/>
@@ -34,7 +34,7 @@ version="2.0" xmlns:iffy="http://tech.interfluidity.com/xml/iffy/" xmlns:atom="h
   <div class="entry-body">
    <div class="flexmark markdown">
     <p>The same processes by which capitalism encourages innovation and efficiency in production also encourage inefficiency and malinnovation in consumption. In production terms, measured as GDP per capita, the United States is one of the wealthiest countries in the world. But in welfare terms, it is at best a middling country, because inefficiencies in consumption offset the benefits of measured production. Those inefficiencies are the predictable outcome of a legal and social environment that enfranchises profit-maximizing firms in political decision making.</p>
-    <p>In the basic capitalist model, firms must compete in a world of consumers whose preferences are fixed and exogenous. At equilibrium firms enjoy accounting profits on average equal to the opportunity cost of entrepreneur's time and investors' capital deployed at a similar level of risk. They earn zero excess or economic profit. Capitalist economics, at a theoretical level, is anchored by this staid, Pareto optimal, equilibrium, but the <em>political</em> case for capitalism has always subsisted in its disequilibrium dynamics. To quote capitalism admirer (no, really!) <a href="https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm#007">Karl Marx</a>:</p>
+    <p>In the basic capitalist model, firms must compete in a world of consumers whose preferences are fixed and exogenous. At equilibrium firms enjoy accounting profits on average equal to the opportunity cost of entrepreneur's time and investors' capital deployed at a similar level of risk. They earn zero excess or economic profit. Capitalist economics, at a theoretical level, is anchored by this staid "Pareto optimal" equilibrium, but the <em>political</em> case for capitalism has always subsisted in its disequilibrium dynamics. To quote capitalism admirer (no, really!) <a href="https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm#007">Karl Marx</a>:</p>
     <blockquote>
      <p>The bourgeoisie, during its rule of scarce one hundred years, has created more massive and more colossal productive forces than have all preceding generations together. Subjection of Nature’s forces to man, machinery, application of chemistry to industry and agriculture, steam-navigation, railways, electric telegraphs, clearing of whole continents for cultivation, canalisation of rivers, whole populations conjured out of the ground — what earlier century had even a presentiment that such productive forces slumbered in the lap of social labour?</p>
     </blockquote>
